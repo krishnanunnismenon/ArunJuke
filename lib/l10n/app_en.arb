@@ -2,7 +2,7 @@
   "@@locale": "en",
   "@@last_modified": "2026-02-07T16:10:00Z",
 
-  "appName": "Musly",
+  "appName": "ArunJuke",
   "@appName": {
     "description": "Application name"
   },
@@ -666,7 +666,7 @@
     "description": "Community translations credit label"
   },
 
-  "communityTranslationsSubtitle": "Help translate Musly on Crowdin",
+  "communityTranslationsSubtitle": "Help translate ArunJuke on Crowdin",
   "@communityTranslationsSubtitle": {
     "description": "Community translations credit subtitle"
   },
@@ -1296,7 +1296,7 @@
   "updateAvailable": "Update Available",
   "@updateAvailable": { "description": "Title of the update available dialog" },
 
-  "updateAvailableSubtitle": "A new version of Musly is available!",
+  "updateAvailableSubtitle": "A new version of ArunJuke is available!",
   "@updateAvailableSubtitle": { "description": "Subtitle in the update dialog" },
 
   "updateCurrentVersion": "Current: v{version}",
@@ -1596,7 +1596,7 @@
   "discordRpcStyleSong": "Song title",
   "@discordRpcStyleSong": { "description": "Discord RPC state style option: show song title" },
 
-  "discordRpcStyleApp": "App name (Musly)",
+  "discordRpcStyleApp": "App name (ArunJuke)",
   "@discordRpcStyleApp": { "description": "Discord RPC state style option: show app name" },
 
   "sectionAutoDj": "AUTO DJ",
@@ -1763,7 +1763,7 @@
   "@sectionAnalyticsPrivacy": { "description": "Analytics and Privacy section header" },
   "anonymousAnalytics": "Anonymous Analytics",
   "@anonymousAnalytics": { "description": "Title for anonymous analytics toggle" },
-  "anonymousAnalyticsSubtitle": "Help improve Musly with anonymous crash reports and usage stats",
+  "anonymousAnalyticsSubtitle": "Help improve ArunJuke with anonymous crash reports and usage stats",
   "@anonymousAnalyticsSubtitle": { "description": "Subtitle explaining anonymous analytics" },
   "deviceId": "Device ID",
   "@deviceId": { "description": "Title for device ID row" },
@@ -1783,9 +1783,9 @@
 
   "@_SUPPORT": {},
   "supportGreeting": "Hey there! 👋",
-  "supportParagraph1": "I'm Devid, the developer behind Musly. I built this app because I love music and believe everyone deserves a beautiful, free music player.",
-  "supportParagraph2": "Musly is completely free and open-source. No ads and no subscription fees. I work on it in my free time because I genuinely enjoy making something useful for people like you.",
-  "supportParagraph3": "But servers, development tools, and coffee aren't free 😅 If Musly has become a part of your daily life and you'd like to say \"thanks,\" a small donation would mean the world to me. It helps cover costs and keeps me motivated to add new features.",
+  "supportParagraph1": "I'm Devid, the developer behind ArunJuke. I built this app because I love music and believe everyone deserves a beautiful, free music player.",
+  "supportParagraph2": "ArunJuke is completely free and open-source. No ads and no subscription fees. I work on it in my free time because I genuinely enjoy making something useful for people like you.",
+  "supportParagraph3": "But servers, development tools, and coffee aren't free 😅 If ArunJuke has become a part of your daily life and you'd like to say \"thanks,\" a small donation would mean the world to me. It helps cover costs and keeps me motivated to add new features.",
   "supportParagraph4": "No pressure at all though - your enjoyment of the app is already the best reward! 💙",
   "supportDonationTitle": "Support with a Donation",
   "supportDonationSubtitle": "via Revolut - any amount helps!",
@@ -1793,7 +1793,7 @@
   "supportDiscordSubtitle": "Get help, suggest features, or just chat",
   "supportWaysTitle": "Other ways to support",
   "supportWayRate": "Leave a rating on the app store",
-  "supportWayShare": "Tell your friends about Musly",
+  "supportWayShare": "Tell your friends about ArunJuke",
   "supportWayBugs": "Report bugs or suggest features",
   "supportWayEnjoy": "Just enjoy the music! 🎵",
   "supportMadeWithLove": "Made with 💙 in Italy",

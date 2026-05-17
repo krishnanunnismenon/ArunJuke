@@ -65,10 +65,10 @@ class BluetoothAvrcpService {
   BluetoothAvrcpService._internal();
 
   static const MethodChannel _methodChannel = MethodChannel(
-    'com.devid.musly/bluetooth_avrcp',
+    'com.devid.arunjuke/bluetooth_avrcp',
   );
   static const EventChannel _eventChannel = EventChannel(
-    'com.devid.musly/bluetooth_avrcp_events',
+    'com.devid.arunjuke/bluetooth_avrcp_events',
   );
 
   StreamSubscription? _eventSubscription;

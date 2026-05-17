@@ -37,7 +37,7 @@ class PrivacyPolicyDialog extends StatefulWidget {
 
 class _PrivacyPolicyDialogState extends State<PrivacyPolicyDialog> {
   Future<void> _openPrivacyPolicy() async {
-    final uri = Uri.parse('https://musly.devid.lol/privacy');
+    final uri = Uri.parse('https://arunjuke.devid.lol/privacy');
     if (await canLaunchUrl(uri)) {
       await launchUrl(uri, mode: LaunchMode.externalApplication);
     }

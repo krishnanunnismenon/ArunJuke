@@ -1,22 +1,22 @@
 <div align="center">
   <a href="https://www.youtube.com/watch?v=JvHzI9AZM0A">
-    <img src="https://github.com/dddevid/Musly/blob/master/musly-promo.gif?raw=true" alt="Musly App Demo" width="100%">
+    <img src="https://github.com/dddevid/ArunJuke/blob/master/arunjuke-promo.gif?raw=true" alt="ArunJuke App Demo" width="100%">
   </a>
 </div>
 
-# Musly - Best Free Navidrome Client & Subsonic Music Player
+# ArunJuke - Best Free Navidrome Client & Subsonic Music Player
 
-**Musly** is a free **Navidrome client** and **Subsonic music player** with a beautiful Apple Music-inspired interface. Stream your self-hosted music library from Navidrome, Subsonic, or Airsonic servers on Android, iOS, Windows, Linux, and macOS.
+**ArunJuke** is a free **Navidrome client** and **Subsonic music player** with a beautiful Apple Music-inspired interface. Stream your self-hosted music library from Navidrome, Subsonic, or Airsonic servers on Android, iOS, Windows, Linux, and macOS.
 
-🌐 **Website:** [musly.devid.lol](https://musly.devid.lol/)
+🌐 **Website:** [arunjuke.devid.lol](https://arunjuke.devid.lol/)
 
-[![Download Musly](https://img.shields.io/badge/Download-Musly%20v1.0.13-fa243c?style=for-the-badge&logo=github)](https://github.com/dddevid/Musly/releases/tag/v1.0.13)
-[![Navidrome Client](https://img.shields.io/badge/Navidrome-Client-blue?style=for-the-badge)](https://musly.devid.lol)
-[![Subsonic Client](https://img.shields.io/badge/Subsonic-Client-green?style=for-the-badge)](https://musly.devid.lol)
+[![Download ArunJuke](https://img.shields.io/badge/Download-ArunJuke%20v1.0.13-fa243c?style=for-the-badge&logo=github)](https://github.com/dddevid/ArunJuke/releases/tag/v1.0.13)
+[![Navidrome Client](https://img.shields.io/badge/Navidrome-Client-blue?style=for-the-badge)](https://arunjuke.devid.lol)
+[![Subsonic Client](https://img.shields.io/badge/Subsonic-Client-green?style=for-the-badge)](https://arunjuke.devid.lol)
 
-## Why Choose Musly as Your Navidrome Client?
+## Why Choose ArunJuke as Your Navidrome Client?
 
-Musly is the best Navidrome client for 2026, offering:
+ArunJuke is the best Navidrome client for 2026, offering:
 
 - 🎵 **Music Streaming** - Stream music from your Subsonic server
 - 🎨 **Apple Music UI** - Beautiful, modern interface inspired by Apple Music
@@ -39,21 +39,21 @@ Musly is the best Navidrome client for 2026, offering:
 
 ## Supported Platforms
 
-Musly is a cross-platform application that supports:
+ArunJuke is a cross-platform application that supports:
 - 📱 **Android**
 - 🍏 **iOS**
 - 🪟 **Windows**
 - 🐧 **Linux**
 - 🍎 **macOS**
 
-## Download Musly - Best Navidrome Client
+## Download ArunJuke - Best Navidrome Client
 
-You can download the latest release of Musly (the best Navidrome client):
-👉 **[Download Musly v1.0.13 - Navidrome Client](https://github.com/dddevid/Musly/releases/tag/v1.0.13)**
+You can download the latest release of ArunJuke (the best Navidrome client):
+👉 **[Download ArunJuke v1.0.13 - Navidrome Client](https://github.com/dddevid/ArunJuke/releases/tag/v1.0.13)**
 
 ## Community
 
-Join our Discord community to get support, share feedback, and connect with other Musly users!
+Join our Discord community to get support, share feedback, and connect with other ArunJuke users!
 
 <div align="center">
 
@@ -65,7 +65,7 @@ Join our Discord community to get support, share feedback, and connect with othe
 
 ## 💖 Support the Project
 
-If you find Musly useful and want to support its development
+If you find ArunJuke useful and want to support its development
 
 | Network | Address |
 | :--- | :--- |
@@ -97,11 +97,11 @@ If you find Musly useful and want to support its development
 
 ## Star History
 
-<a href="https://www.star-history.com/?repos=dddevid%2Fmusly&type=date&legend=top-left">
+<a href="https://www.star-history.com/?repos=dddevid%2Farunjuke&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/image?repos=dddevid/musly&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/image?repos=dddevid/musly&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/image?repos=dddevid/musly&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/image?repos=dddevid/arunjuke&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/image?repos=dddevid/arunjuke&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/image?repos=dddevid/arunjuke&type=date&legend=top-left" />
  </picture>
 </a>
 
@@ -126,17 +126,17 @@ If you find Musly useful and want to support its development
 
 ## Translations
 
-Musly is translated into 24+ languages! Help translate Musly into your language:
+ArunJuke is translated into 24+ languages! Help translate ArunJuke into your language:
 
-📝 **[Contribute on Crowdin](https://crowdin.com/project/musly)**
+📝 **[Contribute on Crowdin](https://crowdin.com/project/arunjuke)**
 
 See [TRANSLATIONS.md](TRANSLATIONS.md) for a complete guide on how to contribute translations.
 
 ## Supported Servers
 
-Musly works with any Subsonic API-compatible server:
+ArunJuke works with any Subsonic API-compatible server:
 
-- [Navidrome](https://www.navidrome.org/) - **Best with Musly!**
+- [Navidrome](https://www.navidrome.org/) - **Best with ArunJuke!**
 - [Subsonic](http://www.subsonic.org/)
 - [Airsonic](https://airsonic.github.io/)
 - [Gonic](https://github.com/sentriz/gonic)
@@ -158,7 +158,7 @@ This project is open source and available under the **Creative Commons Attributi
 
 <div align="center">
 
-[![Views](https://komarev.com/ghpvc/?username=dddevid-Musly&label=VIEWS&color=fa243c&style=for-the-badge)](https://github.com/dddevid/Musly)
+[![Views](https://komarev.com/ghpvc/?username=dddevid-ArunJuke&label=VIEWS&color=fa243c&style=for-the-badge)](https://github.com/dddevid/ArunJuke)
 
 
 </div>

@@ -95,7 +95,7 @@ class _SupportDialogState extends State<SupportDialog> {
 
               // Title
               Text(
-                'Support Musly',
+                'Support ArunJuke',
                 style: TextStyle(
                   fontSize: isSmallScreen ? 20 : 24,
                   fontWeight: FontWeight.bold,
@@ -105,7 +105,7 @@ class _SupportDialogState extends State<SupportDialog> {
 
               // Description
               Text(
-                'Musly is a free, open-source project. Your support helps keep it alive!',
+                'ArunJuke is a free, open-source project. Your support helps keep it alive!',
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   fontSize: isSmallScreen ? 13 : 14,

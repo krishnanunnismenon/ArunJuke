@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:musly/screens/all_songs_screen.dart';
-import 'package:musly/screens/library_screen.dart';
-import 'package:musly/screens/playlists_screen.dart';
-import 'package:musly/screens/settings_screen.dart';
+import 'package:arunjuke/screens/all_songs_screen.dart';
+import 'package:arunjuke/screens/library_screen.dart';
+import 'package:arunjuke/screens/playlists_screen.dart';
+import 'package:arunjuke/screens/settings_screen.dart';
 
 import '../test_helpers.dart';
 import '../bootstrap.dart';

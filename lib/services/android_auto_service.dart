@@ -12,10 +12,10 @@ class AndroidAutoService {
   AndroidAutoService._internal();
 
   static const MethodChannel _methodChannel = MethodChannel(
-    'com.devid.musly/android_auto',
+    'com.devid.arunjuke/android_auto',
   );
   static const EventChannel _eventChannel = EventChannel(
-    'com.devid.musly/android_auto_events',
+    'com.devid.arunjuke/android_auto_events',
   );
 
   StreamSubscription? _eventSubscription;

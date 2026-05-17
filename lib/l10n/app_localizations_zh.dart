@@ -9,7 +9,7 @@ class AppLocalizationsZh extends AppLocalizations {
   AppLocalizationsZh([String locale = 'zh']) : super(locale);
 
   @override
-  String get appName => 'Musly';
+  String get appName => 'ArunJuke';
 
   @override
   String get goodMorning => '早上好';
@@ -418,7 +418,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get communityTranslations => '社区翻译';
 
   @override
-  String get communityTranslationsSubtitle => '在 Crowdin 上帮助翻译 Musly';
+  String get communityTranslationsSubtitle => '在 Crowdin 上帮助翻译 ArunJuke';
 
   @override
   String get yourLibrary => '你的音乐库';
@@ -1184,7 +1184,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get updateAvailable => '有可用更新';
 
   @override
-  String get updateAvailableSubtitle => '新版本的 Musly 已可用！';
+  String get updateAvailableSubtitle => '新版本的 ArunJuke 已可用！';
 
   @override
   String updateCurrentVersion(String version) {
@@ -1448,7 +1448,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get discordRpcStyleSong => 'Song title';
 
   @override
-  String get discordRpcStyleApp => 'App name (Musly)';
+  String get discordRpcStyleApp => 'App name (ArunJuke)';
 
   @override
   String get sectionVolumeNormalization => 'VOLUME NORMALIZATION (REPLAYGAIN)';
@@ -1592,7 +1592,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get anonymousAnalyticsSubtitle =>
-      'Help improve Musly with anonymous crash reports and usage stats';
+      'Help improve ArunJuke with anonymous crash reports and usage stats';
 
   @override
   String get deviceId => 'Device ID';
@@ -1618,15 +1618,15 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get supportParagraph1 =>
-      'I\'m Devid, the developer behind Musly. I built this app because I love music and believe everyone deserves a beautiful, free music player.';
+      'I\'m Devid, the developer behind ArunJuke. I built this app because I love music and believe everyone deserves a beautiful, free music player.';
 
   @override
   String get supportParagraph2 =>
-      'Musly is completely free and open-source. No ads and no subscription fees. I work on it in my free time because I genuinely enjoy making something useful for people like you.';
+      'ArunJuke is completely free and open-source. No ads and no subscription fees. I work on it in my free time because I genuinely enjoy making something useful for people like you.';
 
   @override
   String get supportParagraph3 =>
-      'But servers, development tools, and coffee aren\'t free 😅 If Musly has become a part of your daily life and you\'d like to say \"thanks,\" a small donation would mean the world to me. It helps cover costs and keeps me motivated to add new features.';
+      'But servers, development tools, and coffee aren\'t free 😅 If ArunJuke has become a part of your daily life and you\'d like to say \"thanks,\" a small donation would mean the world to me. It helps cover costs and keeps me motivated to add new features.';
 
   @override
   String get supportParagraph4 =>
@@ -1652,7 +1652,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get supportWayRate => 'Leave a rating on the app store';
 
   @override
-  String get supportWayShare => 'Tell your friends about Musly';
+  String get supportWayShare => 'Tell your friends about ArunJuke';
 
   @override
   String get supportWayBugs => 'Report bugs or suggest features';

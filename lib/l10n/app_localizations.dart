@@ -149,7 +149,7 @@ abstract class AppLocalizations {
   /// Application name
   ///
   /// In en, this message translates to:
-  /// **'Musly'**
+  /// **'ArunJuke'**
   String get appName;
 
   /// Morning greeting
@@ -917,7 +917,7 @@ abstract class AppLocalizations {
   /// Community translations credit subtitle
   ///
   /// In en, this message translates to:
-  /// **'Help translate Musly on Crowdin'**
+  /// **'Help translate ArunJuke on Crowdin'**
   String get communityTranslationsSubtitle;
 
   /// No description provided for @yourLibrary.
@@ -2327,7 +2327,7 @@ abstract class AppLocalizations {
   /// Subtitle in the update dialog
   ///
   /// In en, this message translates to:
-  /// **'A new version of Musly is available!'**
+  /// **'A new version of ArunJuke is available!'**
   String get updateAvailableSubtitle;
 
   /// Current version label in the update dialog
@@ -2819,7 +2819,7 @@ abstract class AppLocalizations {
   /// Discord RPC state style option: show app name
   ///
   /// In en, this message translates to:
-  /// **'App name (Musly)'**
+  /// **'App name (ArunJuke)'**
   String get discordRpcStyleApp;
 
   /// Playback settings section header for ReplayGain
@@ -3083,7 +3083,7 @@ abstract class AppLocalizations {
   /// Subtitle explaining anonymous analytics
   ///
   /// In en, this message translates to:
-  /// **'Help improve Musly with anonymous crash reports and usage stats'**
+  /// **'Help improve ArunJuke with anonymous crash reports and usage stats'**
   String get anonymousAnalyticsSubtitle;
 
   /// Title for device ID row
@@ -3125,19 +3125,19 @@ abstract class AppLocalizations {
   /// No description provided for @supportParagraph1.
   ///
   /// In en, this message translates to:
-  /// **'I\'m Devid, the developer behind Musly. I built this app because I love music and believe everyone deserves a beautiful, free music player.'**
+  /// **'I\'m Devid, the developer behind ArunJuke. I built this app because I love music and believe everyone deserves a beautiful, free music player.'**
   String get supportParagraph1;
 
   /// No description provided for @supportParagraph2.
   ///
   /// In en, this message translates to:
-  /// **'Musly is completely free and open-source. No ads and no subscription fees. I work on it in my free time because I genuinely enjoy making something useful for people like you.'**
+  /// **'ArunJuke is completely free and open-source. No ads and no subscription fees. I work on it in my free time because I genuinely enjoy making something useful for people like you.'**
   String get supportParagraph2;
 
   /// No description provided for @supportParagraph3.
   ///
   /// In en, this message translates to:
-  /// **'But servers, development tools, and coffee aren\'t free 😅 If Musly has become a part of your daily life and you\'d like to say \"thanks,\" a small donation would mean the world to me. It helps cover costs and keeps me motivated to add new features.'**
+  /// **'But servers, development tools, and coffee aren\'t free 😅 If ArunJuke has become a part of your daily life and you\'d like to say \"thanks,\" a small donation would mean the world to me. It helps cover costs and keeps me motivated to add new features.'**
   String get supportParagraph3;
 
   /// No description provided for @supportParagraph4.
@@ -3185,7 +3185,7 @@ abstract class AppLocalizations {
   /// No description provided for @supportWayShare.
   ///
   /// In en, this message translates to:
-  /// **'Tell your friends about Musly'**
+  /// **'Tell your friends about ArunJuke'**
   String get supportWayShare;
 
   /// No description provided for @supportWayBugs.

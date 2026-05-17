@@ -7,7 +7,7 @@
   
 /index.html
   Cache-Control: public, max-age=3600, must-revalidate
-  Link: <https://musly.devid.ink>; rel="canonical"
+  Link: <https://arunjuke.devid.ink>; rel="canonical"
   
 /assets/*
   Cache-Control: public, max-age=31536000, immutable

@@ -245,14 +245,14 @@ void main() async {
       ),
       ChangeNotifierProvider(create: (_) => LibraryProvider(subsonicService)),
     ],
-    child: const MuslyApp(),
+    child: const ArunJukeApp(),
   );
 
   runApp(appWithProviders);
 }
 
-class MuslyApp extends StatelessWidget {
-  const MuslyApp({super.key});
+class ArunJukeApp extends StatelessWidget {
+  const ArunJukeApp({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -284,7 +284,7 @@ class MuslyApp extends StatelessWidget {
         }
 
         return MaterialApp(
-          title: 'Musly',
+          title: 'ArunJuke',
           debugShowCheckedModeBanner: false,
           theme: light,
           darkTheme: dark,

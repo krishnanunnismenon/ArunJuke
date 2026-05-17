@@ -1,7 +1,7 @@
 {
   "@@locale": "es",
   "@@last_modified": "2026-02-07T16:10:00Z",
-  "appName": "Musly",
+  "appName": "ArunJuke",
   "@appName": {
     "description": "Application name"
   },
@@ -506,7 +506,7 @@
   "@communityTranslations": {
     "description": "Community translations credit label"
   },
-  "communityTranslationsSubtitle": "Ayude a traducir Musly en Crowdin",
+  "communityTranslationsSubtitle": "Ayude a traducir ArunJuke en Crowdin",
   "@communityTranslationsSubtitle": {
     "description": "Community translations credit subtitle"
   },
@@ -1167,7 +1167,7 @@
   "@updateAvailable": {
     "description": "Title of the update available dialog"
   },
-  "updateAvailableSubtitle": "¡Una nueva versión de Musly está disponible!",
+  "updateAvailableSubtitle": "¡Una nueva versión de ArunJuke está disponible!",
   "@updateAvailableSubtitle": {
     "description": "Subtitle in the update dialog"
   },
@@ -1545,7 +1545,7 @@
   "@discordRpcStyleSong": {
     "description": "Discord RPC state style option: show song title"
   },
-  "discordRpcStyleApp": "Nombre de la aplicación (Musly)",
+  "discordRpcStyleApp": "Nombre de la aplicación (ArunJuke)",
   "@discordRpcStyleApp": {
     "description": "Discord RPC state style option: show app name"
   },

@@ -9,6 +9,7 @@ enum AccentColor {
   green,
   blue,
   purple,
+  white,
 }
 
 extension AccentColorExt on AccentColor {
@@ -29,6 +30,8 @@ extension AccentColorExt on AccentColor {
         return const Color(0xFF007AFF);
       case AccentColor.purple:
         return const Color(0xFF8B5CF6);
+      case AccentColor.white:
+        return const Color(0xFFFFFFFF);
     }
   }
 
@@ -48,6 +51,8 @@ extension AccentColorExt on AccentColor {
         return 'blue';
       case AccentColor.purple:
         return 'purple';
+      case AccentColor.white:
+        return 'white';
     }
   }
 
@@ -65,6 +70,8 @@ extension AccentColorExt on AccentColor {
         return AccentColor.blue;
       case 'purple':
         return AccentColor.purple;
+      case 'white':
+        return AccentColor.white;
       default:
         return AccentColor.red;
     }

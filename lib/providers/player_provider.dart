@@ -34,7 +34,7 @@ enum RepeatMode { off, all, one }
 class PlayerProvider extends ChangeNotifier {
   final SubsonicService _subsonicService;
   late final StorageService _storageService;
-  final MuslyAudioHandler _audioHandler;
+  final ArunJukeAudioHandler _audioHandler;
   // Convenience getter — use this everywhere just_audio is accessed directly.
   AudioPlayer get _audioPlayer => _audioHandler.player;
   final OfflineService _offlineService = OfflineService();
@@ -142,7 +142,7 @@ class PlayerProvider extends ChangeNotifier {
     _restoreQueueState();
   }
 
-  /// Connect [MuslyAudioHandler] lock-screen commands back to this provider.
+  /// Connect [ArunJukeAudioHandler] lock-screen commands back to this provider.
   /// On iOS these come via [audio_service] instead of [iOSSystemPlugin].
   void _wireAudioHandlerCallbacks() {
     _audioHandler.onPlay = play;
@@ -1575,7 +1575,7 @@ class PlayerProvider extends ChangeNotifier {
           } else {
             final cacheDir = await getTemporaryDirectory();
             final cacheFile = File(
-              '${cacheDir.path}/musly_stream_${song.id.hashCode}.tmp',
+              '${cacheDir.path}/arunjuke_stream_${song.id.hashCode}.tmp',
             );
             // ignore: experimental_member_use
             await _audioPlayer.setAudioSource(
@@ -2259,7 +2259,7 @@ class PlayerProvider extends ChangeNotifier {
     // transcodes and doesn't support HTTP range requests (issue #170).
     final cacheDir = await getTemporaryDirectory();
     final cacheFile = File(
-      '${cacheDir.path}/musly_stream_${song.id.hashCode}.tmp',
+      '${cacheDir.path}/arunjuke_stream_${song.id.hashCode}.tmp',
     );
     // ignore: experimental_member_use
     return LockCachingAudioSource(
@@ -2304,7 +2304,7 @@ class PlayerProvider extends ChangeNotifier {
         } else {
           final cacheDir = await getTemporaryDirectory();
           final cacheFile = File(
-            '${cacheDir.path}/musly_stream_${_currentSong!.id.hashCode}.tmp',
+            '${cacheDir.path}/arunjuke_stream_${_currentSong!.id.hashCode}.tmp',
           );
           // ignore: experimental_member_use
           await _audioPlayer.setAudioSource(
@@ -2546,7 +2546,7 @@ class PlayerProvider extends ChangeNotifier {
       case 'song_title':
         return _currentSong?.title ?? 'Unknown Song';
       case 'app_name':
-        return 'Musly';
+        return 'ArunJuke';
       case 'artist':
       default:
         return _currentSong?.artist ?? 'Unknown Artist';
@@ -2571,9 +2571,9 @@ class PlayerProvider extends ChangeNotifier {
       _discordRpcService.updatePresence(
         state: stateText,
         details: _currentSong!.title,
-        largeImageKey: 'musly_logo',
+        largeImageKey: 'arunjuke_logo',
         largeImageText: _currentSong!.album,
-        smallImageKey: 'musly_logo',
+        smallImageKey: 'arunjuke_logo',
         smallImageText: _isPlaying ? 'Playing' : 'Paused',
         startTime: startTimestamp,
         endTime: endTimestamp,

@@ -30,7 +30,7 @@ class SubsonicService {
   JellyfinService? _jellyfin;
   YoutubeService? _youtube;
 
-  static const String _clientName = 'Musly';
+  static const String _clientName = 'ArunJuke';
   static const String _apiVersion = '1.16.1';
 
   SubsonicService() : _dio = Dio() {
@@ -58,7 +58,7 @@ class SubsonicService {
         onRequest: (options, handler) {
           options.extra['_logSw'] = Stopwatch()..start();
           final safe = _sanitizeUrl(options.uri.toString());
-          debugPrint('[Musly] → ${options.method} $safe');
+          debugPrint('[ArunJuke] → ${options.method} $safe');
           handler.next(options);
         },
         onResponse: (response, handler) {
@@ -66,7 +66,7 @@ class SubsonicService {
           sw?.stop();
           final ms = sw?.elapsedMilliseconds ?? 0;
           final safe = _sanitizeUrl(response.requestOptions.uri.toString());
-          debugPrint('[Musly] ← ${response.statusCode} $safe (${ms}ms)');
+          debugPrint('[ArunJuke] ← ${response.statusCode} $safe (${ms}ms)');
           handler.next(response);
         },
         onError: (e, handler) {
@@ -74,8 +74,8 @@ class SubsonicService {
           sw?.stop();
           final ms = sw?.elapsedMilliseconds ?? 0;
           final safe = _sanitizeUrl(e.requestOptions.uri.toString());
-          debugPrint('[Musly] ✗ ${e.type.name} $safe (${ms}ms) — ${e.message}');
-          if (e.error != null) debugPrint('[Musly]   cause: ${e.error}');
+          debugPrint('[ArunJuke] ✗ ${e.type.name} $safe (${ms}ms) — ${e.message}');
+          if (e.error != null) debugPrint('[ArunJuke]   cause: ${e.error}');
           handler.next(e);
         },
       ),
@@ -257,7 +257,7 @@ class SubsonicService {
     if (_config!.useLegacyAuth) {
       params['p'] = _config!.password;
     } else {
-      const salt = 'musly_stable';
+      const salt = 'arunjuke_stable';
       final token =
           md5.convert(utf8.encode('${_config!.password}$salt')).toString();
       params['t'] = token;

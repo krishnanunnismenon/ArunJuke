@@ -10,16 +10,16 @@ class JellyfinService {
   String _baseUrl = '';
   String? _token;
   String? _userId;
-  String _deviceId = 'musly-app';
+  String _deviceId = 'arunjuke-app';
   bool _allowSelfSigned = false;
 
-  static const _clientName = 'Musly';
+  static const _clientName = 'ArunJuke';
   static const _clientVersion = '1.0.0';
 
   String get _authHeader {
     final parts = [
       'Client="$_clientName"',
-      'Device="Musly"',
+      'Device="ArunJuke"',
       'DeviceId="$_deviceId"',
       'Version="$_clientVersion"',
       if (_token != null) 'Token="$_token"',
@@ -31,7 +31,7 @@ class JellyfinService {
     _baseUrl = config.normalizedUrl;
     _token = config.apiToken;
     _userId = config.userId;
-    _deviceId = 'musly-${config.username}-${config.serverUrl.hashCode.abs()}';
+    _deviceId = 'arunjuke-${config.username}-${config.serverUrl.hashCode.abs()}';
     _allowSelfSigned = config.allowSelfSignedCertificates;
     _buildDio();
   }

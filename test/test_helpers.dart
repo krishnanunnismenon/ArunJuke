@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:musly/l10n/app_localizations.dart';
+import 'package:arunjuke/l10n/app_localizations.dart';
 import 'package:provider/provider.dart';
-import 'package:musly/providers/providers.dart';
-import 'package:musly/services/services.dart';
-import 'package:musly/services/audio_handler.dart';
-import 'package:musly/services/transcoding_service.dart';
+import 'package:arunjuke/providers/providers.dart';
+import 'package:arunjuke/services/services.dart';
+import 'package:arunjuke/services/audio_handler.dart';
+import 'package:arunjuke/services/transcoding_service.dart';
 
 class FakeCastService extends CastService {
   @override
@@ -59,7 +59,7 @@ Widget createTestApp({
         create: (_) =>
             playerProvider ??
             PlayerProvider(service, storage, FakeCastService(), UpnpService(),
-                MuslyAudioHandler(), JukeboxService()),
+                ArunJukeAudioHandler(), JukeboxService()),
       ),
       ChangeNotifierProvider<LibraryProvider>(
         create: (_) => libraryProvider ?? LibraryProvider(service),

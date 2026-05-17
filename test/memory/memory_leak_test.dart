@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:musly/providers/auth_provider.dart';
-import 'package:musly/providers/library_provider.dart';
-import 'package:musly/providers/player_provider.dart';
-import 'package:musly/services/services.dart';
-import 'package:musly/services/audio_handler.dart';
+import 'package:arunjuke/providers/auth_provider.dart';
+import 'package:arunjuke/providers/library_provider.dart';
+import 'package:arunjuke/providers/player_provider.dart';
+import 'package:arunjuke/services/services.dart';
+import 'package:arunjuke/services/audio_handler.dart';
 import 'package:provider/provider.dart';
 
 import '../test_helpers.dart';
@@ -24,7 +24,7 @@ void main() {
         storage,
         FakeCastService(),
         UpnpService(),
-        MuslyAudioHandler(),
+        ArunJukeAudioHandler(),
         JukeboxService(),
       );
 

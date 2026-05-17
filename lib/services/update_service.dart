@@ -48,7 +48,7 @@ class UpdateService {
   static const String currentVersion = '1.0.13';
 
   static const String _apiUrl =
-      'https://api.github.com/repos/dddevid/Musly/releases/latest';
+      'https://api.github.com/repos/dddevid/ArunJuke/releases/latest';
 
   static final _dio = Dio(
     BaseOptions(

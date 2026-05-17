@@ -21,9 +21,9 @@ import 'package:just_audio/just_audio.dart';
 /// [PlayerProvider] receives this handler and uses [player] directly for all
 /// just_audio operations.  It calls [updateNowPlaying] whenever the current
 /// song changes to push metadata up to the lock screen / Control Center.
-class MuslyAudioHandler extends BaseAudioHandler with SeekHandler {
+class ArunJukeAudioHandler extends BaseAudioHandler with SeekHandler {
   final AudioPlayer _player = AudioPlayer();
-  static const _pitchChannel = MethodChannel('com.devid.musly/pitch');
+  static const _pitchChannel = MethodChannel('com.devid.arunjuke/pitch');
 
   /// Exposed so [PlayerProvider] can still call setUrl, play, pause, seek, etc.
   AudioPlayer get player => _player;
@@ -40,7 +40,7 @@ class MuslyAudioHandler extends BaseAudioHandler with SeekHandler {
   Future<void> Function(Duration)? onSeekTo;
   Future<void> Function()? onTogglePlayPause;
 
-  MuslyAudioHandler() {
+  ArunJukeAudioHandler() {
     // Forward just_audio playback events → audio_service playback state.
     // This drives the iOS Control Center / lock screen widget and the
     // Android media notification automatically.
@@ -182,7 +182,7 @@ class MuslyAudioHandler extends BaseAudioHandler with SeekHandler {
   }
 }
 
-/// Initialises [audio_service] and returns the singleton [MuslyAudioHandler].
+/// Initialises [audio_service] and returns the singleton [ArunJukeAudioHandler].
 /// Call this once from [main()] before [runApp()].
 ///
 /// On iOS, AudioService.init() is called so the audio engine runs as a proper
@@ -190,13 +190,13 @@ class MuslyAudioHandler extends BaseAudioHandler with SeekHandler {
 /// On all other platforms (Android, desktop, web) the handler is created
 /// directly — Android manages its own MediaBrowserServiceCompat (MusicService)
 /// for Android Auto and we must not start a second service on top of it.
-Future<MuslyAudioHandler> initAudioService() async {
+Future<ArunJukeAudioHandler> initAudioService() async {
   if (!kIsWeb && Platform.isIOS) {
     return AudioService.init(
-      builder: () => MuslyAudioHandler(),
+      builder: () => ArunJukeAudioHandler(),
       config: const AudioServiceConfig(
-        androidNotificationChannelId: 'com.devid.musly.channel.audio',
-        androidNotificationChannelName: 'Musly',
+        androidNotificationChannelId: 'com.devid.arunjuke.channel.audio',
+        androidNotificationChannelName: 'ArunJuke',
         androidNotificationOngoing: true,
         androidStopForegroundOnPause: true,
         preloadArtwork: false,
@@ -204,5 +204,5 @@ Future<MuslyAudioHandler> initAudioService() async {
     );
   }
   // Android / desktop / web: no AudioService wrapper needed.
-  return MuslyAudioHandler();
+  return ArunJukeAudioHandler();
 }

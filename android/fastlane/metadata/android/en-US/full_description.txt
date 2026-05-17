@@ -1,5 +1,5 @@
 
-Musly is a beautiful Flutter client for Subsonic-compatible music servers (Subsonic, Navidrome, Airsonic, Gonic). Stream music from your own server using an Apple Music-inspired UI that adapts to phones and tablets.
+ArunJuke is a beautiful Flutter client for Subsonic-compatible music servers (Subsonic, Navidrome, Airsonic, Gonic). Stream music from your own server using an Apple Music-inspired UI that adapts to phones and tablets.
 
 Features:
 - Stream music from Subsonic-compatible servers
@@ -14,6 +14,6 @@ Getting started:
 1. Launch the app and enter your Subsonic server URL, username, and password.
 2. Toggle "Legacy Authentication" if your server requires it.
 
-Musly is cross-platform (Android, iOS, Windows, Linux, macOS) and optimized for Android with a prebuilt APK available on the project's GitHub releases page.
+ArunJuke is cross-platform (Android, iOS, Windows, Linux, macOS) and optimized for Android with a prebuilt APK available on the project's GitHub releases page.
 
-Try the latest APK from the releases to test new features. Musly is open source and actively maintained on GitHub.
+Try the latest APK from the releases to test new features. ArunJuke is open source and actively maintained on GitHub.

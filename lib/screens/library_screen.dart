@@ -12,7 +12,7 @@ import '../services/local_music_service.dart';
 import '../theme/app_theme.dart';
 import '../utils/navigation_helper.dart';
 import 'album_screen.dart';
-import 'package:musly/screens/playlist_screen.dart';
+import 'package:arunjuke/screens/playlist_screen.dart';
 import 'favorites_screen.dart';
 import 'liked_albums_screen.dart';
 import 'playlists_screen.dart';

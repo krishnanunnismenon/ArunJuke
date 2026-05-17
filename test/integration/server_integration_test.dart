@@ -43,7 +43,7 @@ void main() {
           'u': config['username'] ?? 'admin',
           'p': config['password'] ?? 'admin',
           'v': '1.16.1',
-          'c': 'musly-test',
+          'c': 'arunjuke-test',
           'f': 'json',
         },
       );
@@ -64,7 +64,7 @@ void main() {
           'u': config['username'] ?? 'admin',
           'p': config['password'] ?? 'admin',
           'v': '1.16.1',
-          'c': 'musly-test',
+          'c': 'arunjuke-test',
           'f': 'json',
           'type': 'random',
           'size': '1',

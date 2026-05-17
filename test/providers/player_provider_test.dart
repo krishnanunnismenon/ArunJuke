@@ -1,11 +1,11 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:musly/models/song.dart';
-import 'package:musly/providers/player_provider.dart';
-import 'package:musly/services/subsonic_service.dart';
-import 'package:musly/services/storage_service.dart';
-import 'package:musly/services/upnp_service.dart';
-import 'package:musly/services/audio_handler.dart';
-import 'package:musly/services/jukebox_service.dart';
+import 'package:arunjuke/models/song.dart';
+import 'package:arunjuke/providers/player_provider.dart';
+import 'package:arunjuke/services/subsonic_service.dart';
+import 'package:arunjuke/services/storage_service.dart';
+import 'package:arunjuke/services/upnp_service.dart';
+import 'package:arunjuke/services/audio_handler.dart';
+import 'package:arunjuke/services/jukebox_service.dart';
 import '../test_helpers.dart';
 import '../bootstrap.dart';
 
@@ -23,7 +23,7 @@ void main() {
         StorageService(),
         FakeCastService(),
         UpnpService(),
-        MuslyAudioHandler(),
+        ArunJukeAudioHandler(),
         JukeboxService(),
       );
     });

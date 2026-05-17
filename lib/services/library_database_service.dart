@@ -12,7 +12,7 @@ import '../models/models.dart';
 /// Batch inserts use transactions and 1k-record chunks so that even
 /// millions of rows can be written without spikes in memory usage.
 class LibraryDatabaseService {
-  static const String _dbName = 'musly_library.db';
+  static const String _dbName = 'arunjuke_library.db';
   static const int _dbVersion = 2; // bumped from 1 after schema changes
   static const int _batchSize = 1000;
 

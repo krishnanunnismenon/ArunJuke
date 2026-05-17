@@ -1,4 +1,4 @@
-# Musly - Navidrome Client - Apache Configuration for SEO
+# ArunJuke - Navidrome Client - Apache Configuration for SEO
 # Enable mod_rewrite
 <IfModule mod_rewrite.c>
     RewriteEngine On
@@ -49,7 +49,7 @@
 
 # Canonical URL header
 <IfModule mod_headers.c>
-    Header set Link "<https://musly.devid.ink>; rel=\"canonical\""
+    Header set Link "<https://arunjuke.devid.ink>; rel=\"canonical\""
 </IfModule>
 
 # Error pages with SEO-friendly messages

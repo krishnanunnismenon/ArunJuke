@@ -10,10 +10,10 @@ class AndroidSystemService {
   AndroidSystemService._internal();
 
   static const MethodChannel _methodChannel = MethodChannel(
-    'com.devid.musly/android_system',
+    'com.devid.arunjuke/android_system',
   );
   static const EventChannel _eventChannel = EventChannel(
-    'com.devid.musly/android_system_events',
+    'com.devid.arunjuke/android_system_events',
   );
 
   StreamSubscription? _eventSubscription;
@@ -161,7 +161,7 @@ class AndroidSystemService {
     int? year,
   }) async {
     // On iOS, MPNowPlayingInfoCenter is maintained by the audio_service plugin
-    // (MuslyAudioHandler.updateNowPlaying).  Calling iOSSystemPlugin here as
+    // (ArunJukeAudioHandler.updateNowPlaying).  Calling iOSSystemPlugin here as
     // well would write conflicting data to the same API, so we bail out early.
     if (defaultTargetPlatform == TargetPlatform.iOS) {
       return;

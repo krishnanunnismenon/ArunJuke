@@ -1,16 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:provider/provider.dart';
-import 'package:musly/main.dart';
-import 'package:musly/providers/auth_provider.dart';
-import 'package:musly/services/services.dart';
-import 'package:musly/services/locale_service.dart';
-import 'package:musly/services/theme_service.dart';
+import 'package:arunjuke/main.dart';
+import 'package:arunjuke/providers/auth_provider.dart';
+import 'package:arunjuke/services/services.dart';
+import 'package:arunjuke/services/locale_service.dart';
+import 'package:arunjuke/services/theme_service.dart';
 import '../bootstrap.dart';
 
 void main() {
   initializeTestEnvironment();
-  group('Musly App Integration Tests', () {
+  group('ArunJuke App Integration Tests', () {
     testWidgets('should display login screen when not authenticated', (
       tester,
     ) async {
@@ -29,13 +29,13 @@ void main() {
               create: (_) => AuthProvider(subsonicService, storageService),
             ),
           ],
-          child: const MaterialApp(home: MuslyApp()),
+          child: const MaterialApp(home: ArunJukeApp()),
         ),
       );
 
       await tester.pump();
 
-      expect(find.text('Musly'), findsWidgets);
+      expect(find.text('ArunJuke'), findsWidgets);
       expect(find.text('Connect to your Subsonic server'), findsOneWidget);
     });
 
@@ -55,7 +55,7 @@ void main() {
               create: (_) => AuthProvider(subsonicService, storageService),
             ),
           ],
-          child: const MaterialApp(home: MuslyApp()),
+          child: const MaterialApp(home: ArunJukeApp()),
         ),
       );
 
@@ -83,7 +83,7 @@ void main() {
               create: (_) => AuthProvider(subsonicService, storageService),
             ),
           ],
-          child: const MaterialApp(home: MuslyApp()),
+          child: const MaterialApp(home: ArunJukeApp()),
         ),
       );
 

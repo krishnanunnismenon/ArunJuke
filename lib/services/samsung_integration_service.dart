@@ -68,10 +68,10 @@ class SamsungIntegrationService {
   SamsungIntegrationService._internal();
 
   static const MethodChannel _methodChannel = MethodChannel(
-    'com.devid.musly/samsung_integration',
+    'com.devid.arunjuke/samsung_integration',
   );
   static const EventChannel _eventChannel = EventChannel(
-    'com.devid.musly/samsung_integration_events',
+    'com.devid.arunjuke/samsung_integration_events',
   );
 
   StreamSubscription? _eventSubscription;

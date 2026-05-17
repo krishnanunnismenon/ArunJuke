@@ -10,8 +10,8 @@ import 'windows_system_service.dart';
 /// Service for managing synchronized lyrics on the lock screen
 /// Handles iOS Live Activities and Android Media Notification updates
 class LockScreenLyricsService {
-  static const _platform = MethodChannel('com.devid.musly/lyrics');
-  static const _eventChannel = EventChannel('com.devid.musly/lyrics_updates');
+  static const _platform = MethodChannel('com.devid.arunjuke/lyrics');
+  static const _eventChannel = EventChannel('com.devid.arunjuke/lyrics_updates');
 
   // Live Activities removed for iOS 15 compatibility (requires iOS 16.1+)
   // final LiveActivities _liveActivities = LiveActivities();
@@ -49,7 +49,7 @@ class LockScreenLyricsService {
     // Live Activities initialization removed for iOS 15 compatibility
     // if (supportsLiveActivities) {
     //   try {
-    //     await _liveActivities.init(appGroupId: 'group.com.dddevid.musly');
+    //     await _liveActivities.init(appGroupId: 'group.com.dddevid.arunjuke');
     //     debugPrint('[Lyrics] LiveActivities initialized');
     //   } catch (e) {
     //     debugPrint('[Lyrics] Failed to initialize LiveActivities: $e');

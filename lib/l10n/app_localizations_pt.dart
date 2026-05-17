@@ -9,7 +9,7 @@ class AppLocalizationsPt extends AppLocalizations {
   AppLocalizationsPt([String locale = 'pt']) : super(locale);
 
   @override
-  String get appName => 'Musly';
+  String get appName => 'ArunJuke';
 
   @override
   String get goodMorning => 'Bom dia';
@@ -425,7 +425,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get communityTranslationsSubtitle =>
-      'Ajude a traduzir o Musly no Crowdin';
+      'Ajude a traduzir o ArunJuke no Crowdin';
 
   @override
   String get yourLibrary => 'Sua Biblioteca';
@@ -1204,7 +1204,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get updateAvailableSubtitle =>
-      'Uma nova versão do Musly está disponível!';
+      'Uma nova versão do ArunJuke está disponível!';
 
   @override
   String updateCurrentVersion(String version) {
@@ -1472,7 +1472,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get discordRpcStyleSong => 'Título da música';
 
   @override
-  String get discordRpcStyleApp => 'Nome do aplicativo (Musly)';
+  String get discordRpcStyleApp => 'Nome do aplicativo (ArunJuke)';
 
   @override
   String get sectionVolumeNormalization =>
@@ -1618,7 +1618,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get anonymousAnalyticsSubtitle =>
-      'Help improve Musly with anonymous crash reports and usage stats';
+      'Help improve ArunJuke with anonymous crash reports and usage stats';
 
   @override
   String get deviceId => 'Device ID';
@@ -1644,15 +1644,15 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get supportParagraph1 =>
-      'I\'m Devid, the developer behind Musly. I built this app because I love music and believe everyone deserves a beautiful, free music player.';
+      'I\'m Devid, the developer behind ArunJuke. I built this app because I love music and believe everyone deserves a beautiful, free music player.';
 
   @override
   String get supportParagraph2 =>
-      'Musly is completely free and open-source. No ads and no subscription fees. I work on it in my free time because I genuinely enjoy making something useful for people like you.';
+      'ArunJuke is completely free and open-source. No ads and no subscription fees. I work on it in my free time because I genuinely enjoy making something useful for people like you.';
 
   @override
   String get supportParagraph3 =>
-      'But servers, development tools, and coffee aren\'t free 😅 If Musly has become a part of your daily life and you\'d like to say \"thanks,\" a small donation would mean the world to me. It helps cover costs and keeps me motivated to add new features.';
+      'But servers, development tools, and coffee aren\'t free 😅 If ArunJuke has become a part of your daily life and you\'d like to say \"thanks,\" a small donation would mean the world to me. It helps cover costs and keeps me motivated to add new features.';
 
   @override
   String get supportParagraph4 =>
@@ -1678,7 +1678,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get supportWayRate => 'Leave a rating on the app store';
 
   @override
-  String get supportWayShare => 'Tell your friends about Musly';
+  String get supportWayShare => 'Tell your friends about ArunJuke';
 
   @override
   String get supportWayBugs => 'Report bugs or suggest features';

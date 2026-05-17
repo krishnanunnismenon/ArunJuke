@@ -81,21 +81,21 @@ class _SettingsAboutTabState extends State<SettingsAboutTab> {
               context,
               icon: Icons.code_rounded,
               title: AppLocalizations.of(context)!.aboutLinkGitHub,
-              url: 'https://github.com/dddevid/Musly',
+              url: 'https://github.com/dddevid/ArunJuke',
             ),
             _buildDivider(context),
             _buildLinkTile(
               context,
               icon: CupertinoIcons.doc_text,
               title: AppLocalizations.of(context)!.aboutLinkChangelog,
-              url: 'https://github.com/dddevid/Musly/releases/tag/v1.0.13',
+              url: 'https://github.com/dddevid/ArunJuke/releases/tag/v1.0.13',
             ),
             _buildDivider(context),
             _buildLinkTile(
               context,
               icon: CupertinoIcons.exclamationmark_bubble,
               title: AppLocalizations.of(context)!.aboutLinkReportIssue,
-              url: 'https://github.com/dddevid/Musly/issues/new',
+              url: 'https://github.com/dddevid/ArunJuke/issues/new',
             ),
             _buildDivider(context),
             _buildLinkTile(
@@ -136,7 +136,7 @@ class _SettingsAboutTabState extends State<SettingsAboutTab> {
                 style: TextStyle(fontSize: 16),
               ),
               subtitle: const Text(
-                'Help improve Musly with anonymous crash reports and usage stats',
+                'Help improve ArunJuke with anonymous crash reports and usage stats',
                 style: TextStyle(fontSize: 12),
               ),
               value: _analyticsEnabled,
@@ -233,7 +233,7 @@ class _SettingsAboutTabState extends State<SettingsAboutTab> {
               context,
               icon: CupertinoIcons.star_fill,
               iconColor: const Color(0xFFFFCC00),
-              title: _hasRated ? 'Thanks for Rating!' : 'Rate Musly',
+              title: _hasRated ? 'Thanks for Rating!' : 'Rate ArunJuke',
               subtitle: _hasRated
                   ? 'You\'ve already rated the app'
                   : 'Share your feedback',
@@ -244,7 +244,7 @@ class _SettingsAboutTabState extends State<SettingsAboutTab> {
               context,
               icon: CupertinoIcons.heart_fill,
               iconColor: const Color(0xFFFF2D55),
-              title: 'Support Musly',
+              title: 'Support ArunJuke',
               subtitle: 'Join Discord or donate',
               onTap: () => _showSupportDialog(context),
             ),
@@ -416,7 +416,7 @@ class _SettingsAboutTabState extends State<SettingsAboutTab> {
       context: context,
       builder: (context) => StatefulBuilder(
         builder: (context, setDialogState) => AlertDialog(
-          title: const Text('Rate Musly'),
+          title: const Text('Rate ArunJuke'),
           content: SingleChildScrollView(
             child: Column(
               mainAxisSize: MainAxisSize.min,

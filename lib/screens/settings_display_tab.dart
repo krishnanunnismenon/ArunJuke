@@ -1201,7 +1201,7 @@ class _SettingsDisplayTabState extends State<SettingsDisplayTab> {
         ),
       ),
       trailing: const Icon(Icons.open_in_new_rounded, size: 18),
-      onTap: () => _launchUrl('https://crowdin.com/project/musly'),
+      onTap: () => _launchUrl('https://crowdin.com/project/arunjuke'),
     );
   }
 
@@ -1427,7 +1427,7 @@ class _AccentColorPicker extends StatelessWidget {
               color: color.color,
               shape: BoxShape.circle,
               border: Border.all(
-                color: isSelected ? Colors.white : Colors.transparent,
+                color: isSelected ? (color == AccentColor.white ? Colors.black : Colors.white) : Colors.transparent,
                 width: 2.5,
               ),
               boxShadow: isSelected
@@ -1441,7 +1441,7 @@ class _AccentColorPicker extends StatelessWidget {
                   : null,
             ),
             child: isSelected
-                ? const Icon(Icons.check, color: Colors.white, size: 16)
+                ? Icon(Icons.check, color: color == AccentColor.white ? Colors.black : Colors.white, size: 16)
                 : null,
           ),
         );
